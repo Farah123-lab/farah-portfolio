@@ -1,6 +1,9 @@
 import { ImageResponse } from "next/og";
 import { site } from "@/data/site";
 
+// Built once, ahead of time (needed for the GitHub Pages copy)
+export const dynamic = "force-static";
+
 /* The preview image shown when your link is shared on LinkedIn, WhatsApp, etc. */
 export const alt = `${site.name} — ${site.role}`;
 export const size = { width: 1200, height: 630 };

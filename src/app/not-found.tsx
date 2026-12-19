@@ -1,4 +1,5 @@
-import { Button } from "@/components/ui/Button";
+import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
 
 export default function NotFound() {
   return (
@@ -12,7 +13,14 @@ export default function NotFound() {
           The page you&apos;re looking for doesn&apos;t exist or has moved.
         </p>
         <div className="mt-10 flex justify-center">
-          <Button href="/">Back to home</Button>
+          {/* Link (not <a>) so the home address is right on every host */}
+          <Link
+            href="/"
+            className="group inline-flex items-center gap-2 rounded-full bg-amber px-6 py-3.5 text-sm font-medium text-ink transition-all hover:bg-amber-soft"
+          >
+            Back to home
+            <ArrowUpRight aria-hidden className="size-4 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
+          </Link>
         </div>
       </div>
     </main>
