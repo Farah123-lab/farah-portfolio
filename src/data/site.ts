@@ -19,7 +19,7 @@ export const site = {
     "I'm looking for internships, junior roles and collaborations in software engineering and AI. If you're a recruiter, a founder or someone working on a problem worth solving, I'd love to hear from you.",
 
   // TODO: replace with your real domain after you publish (for SEO).
-  url: "http://localhost:3000",
+  url: "https://farah123-lab.github.io/farah-portfolio",
 
   // TODO: confirm each of these. Leave null until you have it.
   email: "farah.growth26@gmail.com" as string | null,
