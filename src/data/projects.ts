@@ -30,16 +30,15 @@ export const projects: Project[] = [
     index: "01",
     name: "Sicirka Suuqa",
     tagline: "Reliable crop prices, shared with the farmers who need them.",
-    // TODO: confirm status.
-    status: "In development",
+    status: "Live",
     problem:
       "Farmers in Somalia often sell without knowing the current market price of their crops. Price information is scattered, hard to verify and slow to reach the people who depend on it.",
     solution:
       "An agricultural market-price information system that collects crop prices, verifies them and shares them with farmers in a clear, trustworthy way.",
-    contribution: null, // e.g. "Designed and built the system on my own."
-    tech: [], // e.g. ["Python", "SQLite"]
+    contribution: "Designed and built the system on my own.",
+    tech: ["Python", "Streamlit", "pandas", "Altair", "SQLite", "PostgreSQL (Supabase)"],
     github: null,
-    demo: null,
+    demo: "https://sicirka-dalaga.streamlit.app/",
     preview: "price-board",
     accent: "amber",
   },
@@ -48,15 +47,15 @@ export const projects: Project[] = [
     index: "02",
     name: "Crop Doctor AI",
     tagline: "An AI farming assistant that speaks Somali.",
-    status: "Concept",
+    status: "Live",
     problem:
       "Crop diseases can destroy a harvest, and many Somali farmers have no quick way to identify them or to get farming advice in their own language.",
     solution:
-      "A proposed AI assistant that helps farmers identify crop diseases from photos, answers farming questions and gives help in the Somali language.",
-    contribution: null,
+      "An AI assistant that helps farmers identify crop diseases from photos, answers farming questions and gives help in the Somali language.",
+    contribution: "Designed and built the system on my own.",
     tech: [],
     github: null,
-    demo: null,
+    demo: "https://cropdoctor-so.streamlit.app/",
     preview: "crop-scan",
     accent: "field",
   },

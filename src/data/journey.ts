@@ -15,7 +15,7 @@ export const about = {
     { label: "Based in", value: "Somalia" },
     { label: "Degree", value: "Computer Science graduate" },
     { label: "Focus", value: "Software engineering & AI" },
-    { label: "University", value: null as string | null }, // TODO
+    { label: "University", value: "Somali National University" as string | null },
   ],
   principles: [
     {
@@ -54,13 +54,13 @@ export const journey: JourneyStep[] = [
   {
     phase: "Building",
     title: "Sicirka Suuqa",
-    text: "Turning what I learn into a real system: a market-price information system for Somali farmers.",
-    current: true,
+    text: "Turned what I learned into a real, live system: a market-price information system for Somali farmers.",
   },
   {
-    phase: "Next",
+    phase: "Building",
     title: "Crop Doctor AI",
-    text: "Exploring how AI can help farmers spot crop diseases and get answers in Somali.",
+    text: "Built and launched an AI assistant that helps farmers spot crop diseases and get answers in Somali.",
+    current: true,
   },
 ];
 

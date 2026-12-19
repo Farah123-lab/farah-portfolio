@@ -105,10 +105,11 @@ export function ProjectCard({ project, reverse = false }: { project: Project; re
               <dt className="mb-1.5 font-mono text-[11px] uppercase tracking-widest text-amber">My role</dt>
               <dd className="text-muted">{project.contribution ?? <Placeholder />}</dd>
             </div>
-            <div>
-              <dt className="mb-2 font-mono text-[11px] uppercase tracking-widest text-amber">Technologies</dt>
-              <dd>
-                {project.tech.length > 0 ? (
+            {/* Shown only when technologies are listed in src/data/projects.ts */}
+            {project.tech.length > 0 && (
+              <div>
+                <dt className="mb-2 font-mono text-[11px] uppercase tracking-widest text-amber">Technologies</dt>
+                <dd>
                   <ul className="flex flex-wrap gap-2">
                     {project.tech.map((t) => (
                       <li key={t} className="rounded-full border border-line-strong px-3 py-1 text-xs">
@@ -116,15 +117,16 @@ export function ProjectCard({ project, reverse = false }: { project: Project; re
                       </li>
                     ))}
                   </ul>
-                ) : (
-                  <Placeholder />
-                )}
-              </dd>
-            </div>
+                </dd>
+              </div>
+            )}
           </dl>
 
           <div className="mt-auto flex flex-wrap gap-3 pt-10">
-            <ProjectLink href={project.github} label="Code" icon={<GithubIcon />} />
+            {/* The code button appears once a public GitHub link is added */}
+            {(project.github || !project.demo) && (
+              <ProjectLink href={project.github} label="Code" icon={<GithubIcon />} />
+            )}
             <ProjectLink href={project.demo} label="Live demo" icon={<ExternalLink aria-hidden className="size-4" />} />
           </div>
         </div>
